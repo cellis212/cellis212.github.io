@@ -20,6 +20,12 @@
 Runtime/component logic belongs in owning plugin repos (`al_folio_core`, `al_folio_distill`, `al_search`, `al_icons`, `al_cookie`, and other `al-*` gems).
 Long-form documentation lives in `docs/`; keep this root file as the short discovery entry point for coding agents.
 
+## Publication Updates
+
+- Treat journal articles published online as Early View, online first, or advance access as published papers. Place them with the other published papers above working papers within their topic on both the website and CV, even before volume and issue assignment. Retain the publisher's current citation details and update them when the final issue appears.
+- Keep publication inventories, topic assignments, and published-versus-working placement synchronized with `../Curriculum Vitae/Cameron_Ellis_CV.tex`. Use its compiled topic-organized PDF as `assets/pdf/cv.pdf`.
+- Use the category names `Miscellaneous: Risk & Insurance` and `Miscellaneous: Not Risk & Insurance` on both the website and CV.
+
 ## Validated Local Command Set
 
 Run from repo root:

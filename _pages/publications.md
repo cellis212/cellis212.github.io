@@ -2,7 +2,7 @@
 layout: page
 permalink: /research/
 title: research
-description: Peer-reviewed publications and working papers. Click a topic to filter.
+description: Peer-reviewed publications, working papers, and public reports. Click a topic to filter.
 nav: true
 nav_order: 1
 ---
@@ -105,16 +105,23 @@ nav_order: 1
     </div>
 
     <div class="topic-section" data-topic="misc_insurance">
-      <h2>Miscellaneous: Insurance</h2>
+      <h2>Miscellaneous: Risk &amp; Insurance</h2>
       <div class="publications">
       {% bibliography -f papers -q @*[topic=misc_insurance] -g none %}
       </div>
     </div>
 
     <div class="topic-section" data-topic="misc_not_insurance">
-      <h2>Miscellaneous: Not Insurance</h2>
+      <h2>Miscellaneous: Not Risk &amp; Insurance</h2>
       <div class="publications">
       {% bibliography -f papers -q @*[topic=misc_not_insurance] -g none %}
+      </div>
+    </div>
+
+    <div class="topic-section" data-topic="reports">
+      <h2>Non-Peer Reviewed Writing</h2>
+      <div class="publications">
+      {% bibliography -f papers -q @*[topic=reports] -g none %}
       </div>
     </div>
   </div>
