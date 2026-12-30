@@ -26,6 +26,20 @@ Long-form documentation lives in `docs/`; keep this root file as the short disco
 - Keep publication inventories, topic assignments, and published-versus-working placement synchronized with `../Curriculum Vitae/Cameron_Ellis_CV.tex`. Use its compiled topic-organized PDF as `assets/pdf/cv.pdf`.
 - Use the category names `Miscellaneous: Risk & Insurance` and `Miscellaneous: Not Risk & Insurance` on both the website and CV.
 
+- Display the title, author list and order, and abstract from the latest authoritative manuscript. Use the version of record for published articles. The displayed metadata can differ from an earlier public posting.
+- Link each publicly released work to a verified landing page such as the publisher, SSRN, a working-paper repository, or a coauthor page that describes the work. Keep raw PDF URLs, private manuscripts, data, and internal project URLs out of research entries. Show unreleased work by its author abstract.
+- Keep research entries to metadata, publication or revision status, citations, and public version links. Omit presentation history and commentary about conferences, programs, previous versions, and alternate titles. Retain formal journal and proceedings citations.
+
+### Website Research Exclusions
+
+Keep these works and their alternate versions out of the website research listings during future updates and audits.
+
+- Advantageous Selection by Cameron M. Ellis, Meghan I. Esson, and Eli Liebman (wip_advantageous_selection).
+- Medical School Tuition and the Impact on Physician Specialization (wip_medical_school_tuition).
+- Essays in Insurance Economics (dissertation_insurance_economics).
+- The Creation of Asset Insulation: Private Equity and Life Insurance (wp_asset_insulation).
+- Secondary Markets and the Option Value of Life Insurance (wp_secondary_markets).
+
 ## Validated Local Command Set
 
 Run from repo root:
